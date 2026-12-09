@@ -50,6 +50,13 @@ export default function TabLayout() {
           tabBarIcon: ({ color }) => <IconSymbol size={26} name="checkmark.circle.fill" color={color} />,
         }}
       />
+      <Tabs.Screen
+        name="uretim"
+        options={{
+          title: "Üretim",
+          tabBarIcon: ({ color }) => <IconSymbol size={26} name="paperplane.fill" color={color} />,
+        }}
+      />
     </Tabs>
   );
 }
